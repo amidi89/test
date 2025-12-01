@@ -1,0 +1,28 @@
+.applications-list {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  .page-header {
+    margin-bottom: 24px;
+
+    h2 {
+      margin: 0;
+      color: #1a1a1a;
+    }
+  }
+
+  .table-container {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  }
+}
+
+@media (max-width: 768px) {
+  .applications-list {
+    padding: 16px;
+  }
+}
+
